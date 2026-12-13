@@ -1,0 +1,21 @@
+{
+  "name": "hrmony",
+  "version": "1.0.0",
+  "description": "Fingerprint, face and palm personnel attendance for ISUFST",
+  "type": "module",
+  "scripts": {
+    "build": "echo 'No build step required for single-file HTML app'",
+    "lint": "echo 'No linter configured yet'",
+    "test": "echo 'No tests configured yet'"
+  },
+  "keywords": [
+    "attendance",
+    "biometric",
+    "dtr"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
